@@ -16,7 +16,7 @@ JLGTodoList/
 │   ├── JLGTodoList.API/      # Entry point for API
 │   ├── JLGTodoList.Services/ # Business logic and services
 │   └── ...                   # Solution files, configs
-└── [webapp-folder]/         # Angular 20 frontend (see below)
+└── [webapp-folder]/         # Angular 20 frontend
     ├── package.json
     ├── angular.json
     └── src/
@@ -41,7 +41,7 @@ JLGTodoList/
 
 ---
 
-## 🛠️ Getting Started
+##  Getting Started
 
 ### 1. Clone the Repository
 
