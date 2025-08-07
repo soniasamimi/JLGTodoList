@@ -1,0 +1,58 @@
+<div class="mb-4">
+    <h1 class="display-5">To Do List</h1>
+    <p class="text-muted fs-6">
+        Manage your tasks here
+    </p>
+</div>
+<hr />
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-end mb-3">
+        <button type="button" class="btn btn-success" (click)="add()">
+            Add New Task
+        </button>
+    </div>
+
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th scope="col">#</th>
+                <th scope="col">Task</th>
+                <th scope="col">Due Date</th>
+                <th scope="col">Status</th>
+                <th scope="col">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (item of items; track $index) {
+            <tr>
+                <th scope="row">
+                    {{item.id}}
+                </th>
+                <td>
+                    {{item.title}}
+                </td>
+                <td>
+                    {{item.dueDate | date}}
+                </td>
+                <td>
+                    @if(item.done ) {
+                    <span class="badge bg-success">
+                        Done
+                    </span>
+                    } @else {
+                    <span class="badge bg-warning text-dark">
+                        Pending
+                    </span>
+                    }
+                </td>
+                <td>
+                    <button class="btn btn-sm btn-danger" (click)="deleteItem(item)">
+                        Delete
+                    </button>
+                </td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>

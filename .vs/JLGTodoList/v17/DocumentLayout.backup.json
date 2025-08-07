@@ -1,0 +1,191 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolist.services\\services\\todoitemservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|solutionrelative:jlgtodolist.services\\services\\todoitemservice.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9422CE7-668B-47FA-89A0-42DADA191283}|JLGTodoList.Tests\\JLGTodoList.Tests.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolist.tests\\todoitemservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9422CE7-668B-47FA-89A0-42DADA191283}|JLGTodoList.Tests\\JLGTodoList.Tests.csproj|solutionrelative:jlgtodolist.tests\\todoitemservicetest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A317C396-0696-475F-86C4-DB87105CAB2F}|JLGTodoListApi\\JLGTodoList.Api.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A317C396-0696-475F-86C4-DB87105CAB2F}|JLGTodoListApi\\JLGTodoList.Api.csproj|solutionrelative:jlgtodolistapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistdata\\repositories\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|solutionrelative:jlgtodolistdata\\repositories\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolist.services\\services\\itodoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|solutionrelative:jlgtodolist.services\\services\\itodoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A317C396-0696-475F-86C4-DB87105CAB2F}|JLGTodoListApi\\JLGTodoList.Api.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistapi\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A317C396-0696-475F-86C4-DB87105CAB2F}|JLGTodoListApi\\JLGTodoList.Api.csproj|solutionrelative:jlgtodolistapi\\controllers\\todolistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistdata\\repositories\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|solutionrelative:jlgtodolistdata\\repositories\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistdata\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoList.Data.csproj|solutionrelative:jlgtodolistdata\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolist.services\\jlgtodolist.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A24FCB14-810B-47B2-90FA-88F884A3AB5F}|JLGTodoList.Services\\JLGTodoList.Services.csproj|solutionrelative:jlgtodolist.services\\jlgtodolist.services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoListData.csproj|c:\\users\\sonia\\source\\repos\\jlgtodolist\\jlgtodolistdata\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35EC3577-345F-43F0-A771-59737AA9A72A}|JLGTodoListData\\JLGTodoListData.csproj|solutionrelative:jlgtodolistdata\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListApi\\Program.cs",
+              "RelativeDocumentMoniker": "JLGTodoListApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListApi\\Program.cs",
+              "RelativeToolTip": "JLGTodoListApi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:44:08.401Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Repositories\\TodoItemRepository.cs",
+              "RelativeDocumentMoniker": "JLGTodoListData\\Repositories\\TodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Repositories\\TodoItemRepository.cs",
+              "RelativeToolTip": "JLGTodoListData\\Repositories\\TodoItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:30:15.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TodoItemService.cs.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\Services\\TodoItemService.cs.cs",
+              "RelativeDocumentMoniker": "JLGTodoList.Services\\Services\\TodoItemService.cs.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\Services\\TodoItemService.cs.cs",
+              "RelativeToolTip": "JLGTodoList.Services\\Services\\TodoItemService.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:40:01.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TodoListController.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListApi\\Controllers\\TodoListController.cs",
+              "RelativeDocumentMoniker": "JLGTodoListApi\\Controllers\\TodoListController.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListApi\\Controllers\\TodoListController.cs",
+              "RelativeToolTip": "JLGTodoListApi\\Controllers\\TodoListController.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAUwBIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:52:28.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITodoItemService.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\Services\\ITodoItemService.cs",
+              "RelativeDocumentMoniker": "JLGTodoList.Services\\Services\\ITodoItemService.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\Services\\ITodoItemService.cs",
+              "RelativeToolTip": "JLGTodoList.Services\\Services\\ITodoItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:31:00.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoItemServiceTest.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Tests\\TodoItemServiceTest.cs",
+              "RelativeDocumentMoniker": "JLGTodoList.Tests\\TodoItemServiceTest.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Tests\\TodoItemServiceTest.cs",
+              "RelativeToolTip": "JLGTodoList.Tests\\TodoItemServiceTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:33:29.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Repositories\\ITodoItemRepository.cs",
+              "RelativeDocumentMoniker": "JLGTodoListData\\Repositories\\ITodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Repositories\\ITodoItemRepository.cs",
+              "RelativeToolTip": "JLGTodoListData\\Repositories\\ITodoItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:30:02.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "JLGTodoListData\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Models\\TodoItem.cs",
+              "RelativeToolTip": "JLGTodoListData\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T11:29:20.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JLGTodoList.Services",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\JLGTodoList.Services.csproj",
+              "RelativeDocumentMoniker": "JLGTodoList.Services\\JLGTodoList.Services.csproj",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoList.Services\\JLGTodoList.Services.csproj",
+              "RelativeToolTip": "JLGTodoList.Services\\JLGTodoList.Services.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-04T11:27:03.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Class1.cs",
+              "RelativeDocumentMoniker": "JLGTodoListData\\Class1.cs",
+              "ToolTip": "C:\\Users\\Sonia\\source\\repos\\JLGTodoList\\JLGTodoListData\\Class1.cs",
+              "RelativeToolTip": "JLGTodoListData\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T10:52:40.471Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
